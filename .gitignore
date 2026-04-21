@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+*.log
+
+backend/node_modules/
+backend/.env
+
+jira-time-tracker/node_modules/
+jira-time-tracker/dist/
